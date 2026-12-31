@@ -15,13 +15,13 @@
 <!-- LIVE:START -->
 ### right now
 
-`2026-12-31 16:27 UTC` · public + private · refreshes about hourly
+`2026-12-31 17:26 UTC` · public + private · refreshes about hourly
 
 | today | this week | last 14 days | public repos | followers |
 |------:|----------:|-------------:|-------------:|----------:|
-| **10** | **206** | **208** | **20** | **3** |
+| **19** | **206** | **208** | **20** | **3** |
 
-`12-18` ······ █▁  ▂▆▁ `12-31`
+`12-18` ······ █▁  ▁▆▂ `12-31`
 
 <!-- LIVE:END -->
 
